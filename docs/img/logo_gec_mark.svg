@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 2 53 51" role="img" aria-label="GEC">
+  <!-- Logotipo del GEC: un objeto discretizado en una malla de triángulos (simulación numérica)
+       que emite frentes de onda (electromagnetismo). El último frente, en rojo, es el acento. -->
+  <g stroke="#fff" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M22 38 L36 38 L29 50.1 Z" fill="#12306b"/>
+    <path d="M22 38 L29 50.1 L15 50.1 Z" fill="#1d4fa3"/>
+    <path d="M22 38 L15 50.1 L8 38 Z" fill="#12306b"/>
+    <path d="M22 38 L8 38 L15 25.9 Z" fill="#1d4fa3"/>
+    <path d="M22 38 L15 25.9 L29 25.9 Z" fill="#12306b"/>
+    <path d="M22 38 L29 25.9 L36 38 Z" fill="#1d4fa3"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="3.6">
+    <path d="M25.5 18.3 A20 20 0 0 1 41.7 34.5" stroke="#1d4fa3"/>
+    <path d="M26.7 11.4 A27 27 0 0 1 48.6 33.3" stroke="#12306b"/>
+    <path d="M27.9 4.5 A34 34 0 0 1 55.5 32.1" stroke="#c8102e"/>
+  </g>
+</svg>
