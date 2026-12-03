@@ -239,3 +239,5 @@ main > .ebt:first-child { margin-top: 0; }
 .saltar { position: absolute; left: -9999px; top: 8px; z-index: 50; background: #fff; color: var(--tinta); padding: 8px 14px; border-radius: 3px; font-weight: 600; }
 .saltar:focus { left: 8px; }
 address { font-style: normal; color: var(--suave); }
+.clientes { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.clientes li { font-family: var(--f-mono); font-size: 13px; padding: 6px 12px; border: 1px solid var(--borde); background: var(--tarjeta); border-radius: 2px; }

@@ -79,6 +79,7 @@ module.exports = {
   // Fuente: portal científico de la UAH (consultado el 03/12/2026).
   // Fuente: memorias de los proyectos del grupo (PID2025) y portal científico de la UAH
   trayectoria: [
+    { titulo: "Métodos pioneros", texto: "El responsable del grupo, Felipe Cátedra (IEEE Fellow), formalizó el método CG-FFT para el electromagnetismo, introdujo las superficies NURBS en el electromagnetismo aplicado y combinó el método multinivel de multipolos rápidos con las funciones base características (CBFM)." },
     { titulo: "Simulación de alta frecuencia", texto: "Desde sus inicios el grupo desarrolla técnicas de aceleración del trazado de rayos y métodos asintóticos (óptica física, GO/UTD) para la predicción de la RCS y el análisis de antenas embarcadas, recogidas en herramientas como FASANT y newFASANT." },
     { titulo: "Optimización electromagnética", texto: "Algoritmos genéticos para optimizar la ubicación de antenas en entornos urbanos (proyecto FASPRO, aplicado en Madrid), optimización por enjambre de partículas (PSO) sobre superficies NURBS y para la estimación de la dirección de llegada en colaboración con el INTA, y funciones multiobjetivo para el diseño de antenas." },
     { titulo: "Diseño y medida de antenas", texto: "Diseños para Rymsa con prototipos fabricados y medidos, antenas tipo PIFA y trabajos para el diseño de estructuras aeronáuticas. El grupo realiza medidas en cámara anecoica de antenas y otros dispositivos de microondas." },
@@ -109,7 +110,13 @@ module.exports = {
       tesis: { titulo: "Contribución al estudio del acoplo electromagnético entre antenas lineales en campo próximo y en las cercanías de cuerpos conductores", anio: 1982, universidad: "Universidad Politécnica de Madrid", directores: "Dr. Miguel Calvo Ramón" },
       portal: 150338,
       ids: { orcid: "0000-0003-0914-6391", scopus: "15842946800", wos: "DVU-3301-2022", scholar: "rbOBOLQAAAAJ", dialnet: "2629531" },
-      financiacion: { n: 122, importe: "7.844.448 €", desde: 1996 }
+      financiacion: { n: 122, importe: "7.844.448 €", desde: 1996 },
+      bio: [
+        "IEEE Fellow (2008). Ingeniero y doctor en Ingeniería de Telecomunicación por la Universidad Politécnica de Madrid (1977 y 1982). Trabajó en el Departamento de Radiocomunicación y Procesado de Señal de la UPM de 1976 a 1989, fue catedrático en la Universidad de Cantabria de 1989 a 1998 y en la Universidad de Alcalá de 1998 a 2025, donde hoy es Profesor Emérito. Tiene seis sexenios de investigación.",
+        "Formalizó el método del gradiente conjugado con la transformada rápida de Fourier (CG-FFT) para el electromagnetismo, desarrolló técnicas avanzadas de trazado de rayos para la Teoría Geométrica de la Difracción y una técnica rigurosa que combina el método multinivel de multipolos rápidos con el de funciones base características (CBFM), e introdujo el uso de superficies NURBS en el electromagnetismo aplicado.",
+        "Ha trabajado en más de 100 proyectos de compatibilidad electromagnética, antenas, componentes de microondas, sección radar y comunicaciones móviles, y ha desarrollado herramientas de simulación para empresas e instituciones como EADS, JPL, la Agencia Espacial Europea, el INTA, Indra o el Ministerio de Defensa. Impulsó la creación de la EBT newFASANT, adquirida por Altair en 2019, y fue investigador principal de la Cátedra ENIA IA3 de 2023 a 2025.",
+        "Ha dirigido 25 tesis doctorales y ha publicado más de 100 artículos, tres libros y unos 12 capítulos de libro, y ha impartido cursos y más de doscientas presentaciones en congresos internacionales."
+      ]
     },
     {
       slug: "carlos-delgado-hita",
@@ -277,7 +284,7 @@ module.exports = {
   // doi sin el prefijo https://doi.org/
   publicaciones: [
     { anio: 2026, titulo: "Aircraft Classification Using Convolutional Neural Networks on RCS Data and ISAR Images", autores: "D. Paramés, A. Del Barrio, D. Cabornero, I. González, L. Lozano, M. F. Cátedra", revista: "IEEE Transactions on Aerospace and Electronic Systems, 62", doi: "10.1109/TAES.2026.3733936" },
-    { anio: 2025, titulo: "Application of Relational Databases to the Acceleration of Ray Tracing in High Frequency Asymptotic Techniques", autores: "D. Cabornero, L. Lozano, I. González, Á. Somolinos, M. F. Cátedra", revista: "IEEE Open Journal of Antennas and Propagation, 6, pp. 1234-1248", doi: "10.1109/OJAP.2025.3549922" },
+    { anio: 2025, titulo: "Application of Relational Databases to the Acceleration of Ray Tracing in High Frequency Asymptotic Techniques", autores: "D. Cabornero, L. Lozano, I. González, Á. Somolinos, M. F. Cátedra", revista: "IEEE Open Journal of Antennas and Propagation, 6(3), pp. 810-820", doi: "10.1109/OJAP.2025.3549922" },
     { anio: 2024, titulo: "Efficient Interpolation Technique for the Analysis of RCS Problems", autores: "E. García, C. Delgado, M. F. Cátedra", revista: "IEEE Transactions on Antennas and Propagation, 72(8)", doi: "10.1109/TAP.2024.3428413" },
     { anio: 2024, titulo: "A Computationally Efficient Technique Using Characteristic Basis Functions and Large Block Sizes", autores: "E. García, C. Delgado, M. F. Cátedra", revista: "IEEE Antennas and Wireless Propagation Letters, 23(4)", doi: "10.1109/LAWP.2024.3355539" },
     { anio: 2024, titulo: "An Efficient Dual Application of the Adaptive Cross Approximation for Scattering and Radiation Problems", autores: "E. García, C. Delgado, M. F. Cátedra", revista: "Electronics, 13(24)", doi: "10.3390/electronics13244890" },
@@ -288,6 +295,12 @@ module.exports = {
     { anio: 2021, titulo: "Full-Wave Computation of Monostatic RCS Using Ray-Tracing and Adaptive Macro-Basis Functions", autores: "C. Delgado, E. García, L. Lozano, M. F. Cátedra", revista: "IEEE Transactions on Antennas and Propagation, 69(6)", doi: "10.1109/TAP.2020.3037664" },
     { anio: 2021, titulo: "Fast Computation by MLFMM-FFT with NURBS in Large Volumetric Dielectric Structures", autores: "Á. Somolinos, I. González, M. F. Cátedra", revista: "Electronics, 10(13)", doi: "10.3390/electronics10131560" },
     { anio: 2021, titulo: "Fast Hybrid Computational Technique for the Analysis of Radome Structures Using Dual Domain Decomposition", autores: "C. Delgado, E. García, M. F. Cátedra", revista: "Electronics, 10(18)", doi: "10.3390/electronics10182196" },
+    { anio: 2019, titulo: "Ray-Tracing-Based Dual-Domain Analysis Technique Using the Method of Moments and the Multilevel Fast Multipole Algorithm", autores: "C. Delgado, E. García, M. F. Cátedra", revista: "IEEE Transactions on Antennas and Propagation, 67(12)", doi: "10.1109/TAP.2019.2930187" },
+    { anio: 2019, titulo: "Experimental Validation of Generating Two Spaced Beams With Reflectarrays by VRT", autores: "Á. Somolinos, R. Florencio, I. González, J. A. Encinar, M. F. Cátedra", revista: "IEEE Transactions on Antennas and Propagation, 67(6)", doi: "10.1109/TAP.2019.2907862" },
+    { anio: 2019, titulo: "Efficient Strategy for Parallelisation of Multilevel Fast Multipole Algorithm Using CUDA", autores: "E. García, C. Delgado, L. Lozano, M. F. Cátedra", revista: "IET Microwaves, Antennas & Propagation, 13(10)", doi: "10.1049/iet-map.2018.5568" },
+    { anio: 2019, titulo: "A Novel and Efficient Technique Based on the Characteristic Basis Functions Method for Solving Scattering Problems", autores: "E. García, C. Delgado, M. F. Cátedra", revista: "IEEE Transactions on Antennas and Propagation, 67(5)", doi: "10.1109/TAP.2019.2901068" },
+    { anio: 2018, titulo: "Combination of Ray-Tracing and the Method of Moments for Electromagnetic Radiation Analysis Using Reduced Meshes", autores: "C. Delgado, M. F. Cátedra", revista: "Journal of Computational Physics, 361", doi: "10.1016/j.jcp.2018.01.040" },
+    { anio: 2018, titulo: "Sparse Approximate Inverse Preconditioner With Parametric Sparsity Pattern Applied to the Macrobasis Function Methods", autores: "C. Delgado, M. F. Cátedra", revista: "IEEE Antennas and Wireless Propagation Letters, 17(5)", doi: "10.1109/LAWP.2018.2819085" },
     { anio: 2017, titulo: "Efficient combination of acceleration techniques applied to high frequency methods for solving radiation and scattering problems", autores: "L. Lozano, M. J. Algar, E. García, I. González, M. F. Cátedra", revista: "Computer Physics Communications, 221", doi: "10.1016/j.cpc.2017.07.014" },
     { anio: 2017, titulo: "An efficient hybrid technique in RCS predictions of complex targets at high frequencies", autores: "M. J. Algar, L. Lozano, J. Moreno, I. González, M. F. Cátedra", revista: "Journal of Computational Physics, 345", doi: "10.1016/j.jcp.2017.05.035" },
     { anio: 2012, titulo: "Application of the Particle Swarm Optimization to the Computation of the GO/UTD Reflection Points over NURBS Surfaces", autores: "O. Gutiérrez, F. Sáez de Adana, A. del Corte", revista: "Progress In Electromagnetics Research Letters, 35", doi: "10.2528/PIERL12062507" }
@@ -299,6 +312,10 @@ module.exports = {
     { anio: 2026, titulo: "Acceleration of Physical Optics Integral with Relational Databases", congreso: "European Conference on Antennas and Propagation (EuCAP 2026), Dublín" },
     { anio: 2025, titulo: "First Experiences Applying Artificial Intelligence (AI) to Electromagnetic Problems in Electronic Warfare", congreso: "Iberian Meeting on Computational Electromagnetics (EIEC 2025), Aveiro" },
     { anio: 2010, titulo: "FASANT: A Versatile Tool to Analyze Radio Localization System at Indoor or Outdoor Environments", autores: "L. Lozano, M. J. Algar, I. González, M. F. Cátedra", congreso: "Distributed Computing and Artificial Intelligence (DCAI 2010), Advances in Intelligent and Soft Computing, pp. 259-266", doi: "10.1007/978-3-642-14883-5_34" }
+  ],
+
+  libros: [
+    { anio: 1995, titulo: "The CG-FFT Method: Application of Signal Processing Techniques to Electromagnetics", autores: "M. F. Cátedra, R. P. Torres, J. Basterrechea, E. Gago", revista: "Artech House, Norwood (MA)" }
   ],
 
   preprints: [
@@ -323,6 +340,8 @@ module.exports = {
       ]
     },
     texto: "El grupo transfiere sus técnicas de simulación a la industria aeroespacial, de defensa y de telecomunicaciones desde hace más de dos décadas.",
+    // Fuente: CV de M. F. Cátedra (2026)
+    clientes: ["Agencia Espacial Europea (ESA)", "NASA JPL", "CNES", "INTA", "Ministerio de Defensa", "EADS", "CASA", "Indra", "Alcatel", "Alenia", "DASA", "Matra Space", "SAAB", "Volvo", "Ericsson", "Telefónica", "Bosch", "Mitsubishi", "Kawasaki Heavy Industries", "Israel Aerospace Industries", "Bazán", "Rymsa", "Isdefe", "ENSA", "KTH", "Universidad de Texas", "Drexel University"],
     hitos: [
       { titulo: "Altair Feko y Altair newFASANT", texto: "Técnicas del grupo integradas en herramientas comerciales de simulación electromagnética, con contratos de investigación con Altair desde 2019." },
       { titulo: "Contratos con la industria", texto: "Más de 70 contratos de I+D con empresas y organismos como Airbus Defence and Space, EADS-CASA, Indra, INTA, ESA, CNES, FICOSA y Acciona Energía." },
@@ -352,6 +371,7 @@ module.exports = {
       { titulo: "Aceleración del cálculo de reflexiones en superficies NURBS con IA", curso: "2025-2026" },
       { titulo: "Inteligencia artificial para predecir la visibilidad entre puntos en un escenario 3D", curso: "2025-2026" }
     ],
+    dirigidas: "El responsable del grupo, Felipe Cátedra, ha dirigido 25 tesis doctorales a lo largo de su carrera; aquí se recogen las más recientes defendidas en el grupo.",
     egresados: "Los doctores formados en el grupo trabajan en la universidad, en organismos públicos de investigación y en la industria: entre otros, como profesores de la Universidad de Alcalá o al frente del Laboratorio de Detectabilidad y Guerra Electrónica del INTA.",
     texto: "Los miembros del grupo dirigen tesis doctorales y trabajos de fin de grado y de máster en electromagnetismo computacional, inteligencia artificial y bases de datos."
   }

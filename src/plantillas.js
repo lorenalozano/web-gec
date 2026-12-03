@@ -293,8 +293,9 @@ function generar(D) {
       <div class="filtros" role="group" aria-label="Filtrar por año"><button class="activo" data-anio="">Todos</button>${anios.map((a) => `<button data-anio="${a}">${a}</button>`).join("")}</div>
       <div id="pubs">${listaPublicaciones(D.publicaciones, true)}</div>
     </section>
-    ${D.preprints.length ? `<section class="bloque">${sec(2, "Preprints")}${listaPublicaciones(D.preprints)}</section>` : ""}
-    ${D.congresos.length ? `<section class="bloque">${sec(D.preprints.length ? 3 : 2, "Comunicaciones a congresos")}${listaPublicaciones(D.congresos)}</section>` : ""}
+    ${[["Preprints", D.preprints], ["Comunicaciones a congresos", D.congresos], ["Libros", D.libros]]
+      .filter(([, l]) => l && l.length)
+      .map(([t, l], i) => `<section class="bloque">${sec(i + 2, t)}${listaPublicaciones(l)}</section>`).join("")}
     <p class="meta" style="margin-top:28px">La relación completa está en el ${enlaceExt(G.portalCientifico.replace("detalle", "publicaciones"), "portal científico de la UAH")}.</p>
     </div>`,
     `Artículos del ${G.siglas} (UAH) en IEEE Transactions on Antennas and Propagation, IEEE Transactions on Aerospace and Electronic Systems y otras revistas internacionales.`);
@@ -304,7 +305,11 @@ function generar(D) {
   paginaSeccion("transferencia/", bloqueEBT() + `<div class="wrap"><section class="bloque">
       ${sec(1, "Otras vías de transferencia")}
       <div class="grid">${D.transferencia.hitos.map((h) => `<div class="card hito"><h3>${esc(h.titulo)}</h3><p>${esc(h.texto)}</p></div>`).join("")}</div>
-    </section></div>`,
+    </section>
+    ${D.transferencia.clientes ? `<section class="bloque">${sec(2, "Empresas e instituciones")}
+      <p class="intro">Empresas e instituciones para las que se han desarrollado y aplicado herramientas de simulación electromagnética.</p>
+      <ul class="clientes">${D.transferencia.clientes.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>
+    </section>` : ""}</div>`,
     `Transferencia del ${G.siglas} (UAH): la EBT newFASANT, adquirida por Altair en 2019, técnicas integradas en Altair Feko y contratos con la industria aeroespacial y de defensa.`);
 
   // Integrantes
@@ -376,6 +381,7 @@ function generar(D) {
     const F = D.formacion;
     paginaSeccion("formacion/", `<div class="wrap">
       <section class="bloque">${sec(1, "Tesis doctorales defendidas")}
+        ${F.dirigidas ? `<p class="intro" style="margin-top:0">${esc(F.dirigidas)}</p>` : ""}
         <ul class="lista">${F.tesis.map((t) => `<li><span class="anio">${esc(t.anio)}</span><div><div class="t">${esc(t.titulo || t.autor)}</div><div class="meta">${t.titulo ? esc(t.autor) + " · " : ""}${esc(t.universidad)}${t.directores ? " · Dirigida por " + esc(t.directores) : ""}${t.calificacion ? " · " + esc(t.calificacion) : ""}${t.nota ? " · " + esc(t.nota) : ""}</div></div></li>`).join("")}</ul>
         ${F.egresados ? `<p class="intro" style="margin-top:20px">${esc(F.egresados)}</p>` : ""}
       </section>
