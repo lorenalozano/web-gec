@@ -27,7 +27,11 @@ Páginas: `/`, `/investigacion/`, `/proyectos/`, `/produccion/`, `/transferencia
    ```bash
    node build.js
    ```
-3. Hacer commit y push (incluida la carpeta `docs/`). GitHub Pages publica los cambios en uno o dos minutos.
+3. Subir los cambios (incluida la carpeta `docs/`) con git, o con el script `publicar.py`, que regenera la web y la sube con la CLI de GitHub (`gh`) sin necesidad de git:
+   ```bash
+   python3 publicar.py "Mensaje del cambio"
+   ```
+   GitHub Pages publica los cambios en uno o dos minutos.
 
 ## Verla en local
 

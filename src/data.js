@@ -45,6 +45,16 @@ module.exports = {
 
   lineas: [
     {
+      titulo: "Inteligencia artificial aplicada al electromagnetismo",
+      texto: "Clasificación de aeronaves con redes convolucionales a partir de datos RCS e imágenes ISAR, estimación de la dirección de llegada (DOA) con redes neuronales y evaluación de la robustez de estos modelos, con datos sintéticos generados por las herramientas del grupo.",
+      etiquetas: ["Deep learning", "ISAR", "DOA"]
+    },
+    {
+      titulo: "Imagen por microondas para aplicaciones biomédicas",
+      texto: "Línea emergente que combina la simulación electromagnética, el procesamiento del lenguaje natural y los grafos de conocimiento, en colaboración con el Hospital General Universitario Gregorio Marañón.",
+      etiquetas: ["Microondas", "PLN", "Grafos de conocimiento"]
+    },
+    {
       titulo: "Métodos numéricos rigurosos",
       texto: "Método de los momentos acelerado con MLFMA, funciones base características (CBFM), aproximación cruzada adaptativa (ACA) y precondicionadores dispersos para estructuras eléctricamente grandes, radomos y dieléctricos volumétricos.",
       etiquetas: ["MoM", "MLFMA", "CBFM", "ACA"]
@@ -60,19 +70,9 @@ module.exports = {
       etiquetas: ["Propagación", "V2X", "5G"]
     },
     {
-      titulo: "Inteligencia artificial aplicada al electromagnetismo",
-      texto: "Clasificación de aeronaves con redes convolucionales a partir de datos RCS e imágenes ISAR, estimación de la dirección de llegada (DOA) con redes neuronales y evaluación de la robustez de estos modelos, con datos sintéticos generados por las herramientas del grupo.",
-      etiquetas: ["Deep learning", "ISAR", "DOA"]
-    },
-    {
       titulo: "Computación de alto rendimiento y datos",
       texto: "Paralelización de algoritmos de electromagnetismo computacional, aceleración en GPU y bases de datos relacionales para acelerar el trazado de rayos.",
       etiquetas: ["HPC", "GPU", "Bases de datos"]
-    },
-    {
-      titulo: "Imagen por microondas para aplicaciones biomédicas",
-      texto: "Línea emergente que combina la simulación electromagnética, el procesamiento del lenguaje natural y los grafos de conocimiento, en colaboración con el Hospital General Universitario Gregorio Marañón.",
-      etiquetas: ["Microondas", "PLN", "Grafos de conocimiento"]
     }
   ],
 
