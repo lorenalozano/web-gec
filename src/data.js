@@ -186,7 +186,7 @@ module.exports = {
       email: "lorena.lozano@uah.es",
       tesis: { titulo: "Desarrollo de técnicas de aceleración de trazados de rayos para la reducción del coste computacional asociado al análisis de la sección radar utilizando óptica física", anio: 2006, universidad: "Universidad de Alcalá", directores: "Dr. Francisco Manuel Sáez de Adana Herrero y Dr. Óscar Gutiérrez Blanco" },
       portal: 150820,
-      web: "https://lorenalozano.github.io/web-lorena-lozano/",
+      web: "https://lorenalozanoplata.github.io/",
       ids: { orcid: "0000-0002-0137-7868", scopus: "7007164964", wos: "L-5333-2015", scholar: "3CMD69MAAAAJ", dialnet: "4828099" },
       financiacion: { n: 51 },
       bio: [
